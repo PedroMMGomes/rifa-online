@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8945c"/>
+      <stop offset="45%" style="stop-color:#8b3a1a"/>
+      <stop offset="100%" style="stop-color:#1a120c"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a1810"/>
+      <stop offset="100%" style="stop-color:#0d0806"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#sky)"/>
+  <ellipse cx="900" cy="120" rx="180" ry="60" fill="#f4c48a" opacity="0.35"/>
+  <path d="M0 260 Q300 220 600 250 T1200 240 L1200 400 L0 400 Z" fill="url(#sea)"/>
+  <text x="600" y="195" text-anchor="middle" fill="#f5e6c8" font-family="Georgia,serif" font-size="42" font-weight="600" letter-spacing="0.15em">SORTEIO ESPECIAL</text>
+  <text x="600" y="235" text-anchor="middle" fill="#e8c47a" font-family="Georgia,serif" font-size="18" opacity="0.95">La Foca da Croa � Barra de Catuama</text>
+</svg>

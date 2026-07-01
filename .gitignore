@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.local
+*.log
+
+# Estado da rifa no PC (gerado pelo servidor local)
+data/raffle-sold.json
